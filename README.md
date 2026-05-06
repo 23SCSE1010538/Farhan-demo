@@ -1,2 +1,3 @@
 # Farhan-demo
-This is my demo repository
+This is my demo repository.
+Author - Farhan Ahmad
